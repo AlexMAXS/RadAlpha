@@ -1,0 +1,132 @@
+{
+ "size":[1024,768],
+ "regions":{"sidebar":[868,0,1024,768],"cash":[910,0,1024,26],"power":[868,210,880,740],"minimap":[880,28,1015,165]},
+ "points":{
+ "rally_building":[450,300],"mcv":[450,380],"build":[890,205],"support":[925,205],"inf":[960,205],"vehicles":[995,205],
+ "repair":[886,174],"sell":[920,174],"damaged":[470,350],
+ "right0":[431,80],"scout_unit":[280,430],"army0":[60,80],"army1":[800,680],"half":[430,680],
+ "home":[920,110],"front":[980,65],"scout":[955,96],
+ "miner":[330,420],"hurt":[510,420],"intercept":[600,390],
+ "power":[910,250],"refinery":[976,250],"barracks":[910,300],"factory":[976,300],
+ "radar":[910,350],"tech":[976,350],"defense":[910,250],
+ "worker":[910,250],"soldier":[910,250],"tank":[976,250],"aa":[910,300],
+ "enemy":[560,300],"yard":[590,300],"plant":[620,300],"generator":[650,300],"mine":[680,300],"truck":[710,300]
+ },
+ "sites":[[370,330],[530,330],[370,480],[530,480]],
+ "green_min":150,"green_margin":65,
+ "verified_items":[],
+ "points_meta":{
+ "rally_building": {
+  "status": "待实测"
+ },
+ "mcv": {
+  "status": "待实测"
+ },
+ "build": {
+  "status": "待实测"
+ },
+ "support": {
+  "status": "待实测"
+ },
+ "inf": {
+  "status": "待实测"
+ },
+ "vehicles": {
+  "status": "待实测"
+ },
+ "repair": {
+  "status": "待实测"
+ },
+ "sell": {
+  "status": "待实测"
+ },
+ "damaged": {
+  "status": "待实测"
+ },
+ "right0": {
+  "status": "待实测"
+ },
+ "scout_unit": {
+  "status": "待实测"
+ },
+ "army0": {
+  "status": "待实测"
+ },
+ "army1": {
+  "status": "待实测"
+ },
+ "half": {
+  "status": "待实测"
+ },
+ "home": {
+  "status": "待实测"
+ },
+ "front": {
+  "status": "待实测"
+ },
+ "scout": {
+  "status": "待实测"
+ },
+ "miner": {
+  "status": "待实测"
+ },
+ "hurt": {
+  "status": "待实测"
+ },
+ "intercept": {
+  "status": "待实测"
+ },
+ "power": {
+  "status": "待实测"
+ },
+ "refinery": {
+  "status": "待实测"
+ },
+ "barracks": {
+  "status": "待实测"
+ },
+ "factory": {
+  "status": "待实测"
+ },
+ "radar": {
+  "status": "待实测"
+ },
+ "tech": {
+  "status": "待实测"
+ },
+ "defense": {
+  "status": "待实测"
+ },
+ "worker": {
+  "status": "待实测"
+ },
+ "soldier": {
+  "status": "待实测"
+ },
+ "tank": {
+  "status": "待实测"
+ },
+ "aa": {
+  "status": "待实测"
+ },
+ "enemy": {
+  "status": "待实测"
+ },
+ "yard": {
+  "status": "待实测"
+ },
+ "plant": {
+  "status": "待实测"
+ },
+ "generator": {
+  "status": "待实测"
+ },
+ "mine": {
+  "status": "待实测"
+ },
+ "truck": {
+  "status": "待实测"
+ }
+},
+ "ready":[]
+}

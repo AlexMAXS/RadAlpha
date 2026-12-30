@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="app-token" content="__REDALPHA_TOKEN__">
+<meta name="theme-color" content="#0b121d">
+<title>赤潮 RED-ALPHA · AI 进化指挥中心</title>
+<link rel="icon" type="image/svg+xml" href="./logo.svg">
+<link rel="stylesheet" href="./app.css">
+<script src="./boot.js" defer></script>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><img src="./logo.svg" width="46" height="46" alt="赤潮"><div><div class="brand-title">赤 潮 <span>RED·ALPHA</span></div><div class="brand-sub">AI EVOLUTION COMMAND</div></div></div>
+    <div class="edition"><span>V2.0.0</span><span>226 × 4 / 30</span></div>
+    <nav id="navigation" aria-label="主菜单"></nav>
+    <div class="sidebar-bottom"><div class="local-tag"><i class="status-dot green"></i><div><b>本地离线运行</b><small>127.0.0.1 · PRIVATE CORE</small></div></div><button class="nav-exit" data-action="shutdown">关闭控制台 <span>↗</span></button><p>仅用于本地虚拟游戏实验</p></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="top-left"><button class="icon-button mobile-toggle" data-action="menu" aria-label="显示菜单">☰</button><span class="signal-bars"><i></i><i></i><i></i><i></i></span><span class="top-label">RED-ALPHA <em>/</em> <span id="breadcrumb">总控台</span></span></div><div class="top-right"><button class="job-indicator" data-action="active-job" id="top-job"><i class="status-dot"></i><span>后台空闲</span></button><span class="top-clock" id="top-clock">--:--:--</span><span class="build-badge">BUILD 2.0.0</span></div></header>
+    <main class="main" id="page" tabindex="-1"><div class="boot-screen" role="status"><div class="loader-pixel"></div><h2>正在连接本地指挥核心</h2><p>INITIALIZING COMMAND CENTER</p><div class="notice" style="max-width:560px;text-align:left;margin-top:18px"><div>如果连接停留超过 15 秒：请先完整解压程序，双击 <b>start_gui_windows.cmd</b>，保持启动器窗口打开，并访问窗口显示的本机 HTTP 地址。不要直接打开 index.html。<br>可双击 <b>verify_gui_windows.cmd</b> 检查连接。</div></div><noscript>检测到浏览器未启用 JavaScript。请用新版 Edge 或 Chrome 打开本机服务地址。</noscript></div></main>
+    <footer class="footer"><span><i class="status-dot green"></i> LOCAL COMMAND CENTER</span><span>离线游戏 · 真实数据优先 · 独立验证</span><span id="footer-status">连接中</span></footer>
+  </div>
+</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<dialog id="detail-dialog" class="dialog"><header><div><div class="eyebrow">COMMAND EVENT / TASK LOG</div><h2 id="dialog-title">任务详情</h2></div><button class="icon-button" data-action="close-dialog" aria-label="关闭">×</button></header><div id="dialog-body" class="dialog-body"></div><footer class="dialog-footer"><button class="button secondary" data-action="close-dialog">返回</button></footer></dialog>
+<input id="settings-upload" type="file" accept=".json,application/json" hidden>
+</body>
+</html>

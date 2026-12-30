@@ -1,0 +1,9 @@
+{
+  "schema": "redalpha-v1.0-34x18",
+  "backend": "chrono",
+  "input_features": 34,
+  "action_count": 18,
+  "checkpoint_steps": 8192,
+  "onnxruntime_verified": true,
+  "note": "ONNX 模型必须接收真实游戏的同版本观测与合法动作掩码；不得直接代替 aimd.ini。"
+}

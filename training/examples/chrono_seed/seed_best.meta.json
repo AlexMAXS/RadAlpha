@@ -1,0 +1,60 @@
+{
+  "schema": "redalpha-v1.0-34x18",
+  "algorithm": "MaskablePPO",
+  "backend": "chrono",
+  "num_timesteps": 8192,
+  "gamma": 0.995,
+  "created_utc": "2026-12-06T13:50:39.831081+00:00",
+  "sha256": "b460f15386c4a699a7b1df4d0bb9f2b53dc7300309a991af0311131c30c9aaf5",
+  "game_config": {
+    "backend": "chrono",
+    "mix_dir": "",
+    "maps": [
+      "simple-1v1-no-preview.map"
+    ],
+    "faction": "random",
+    "opponent_faction": "random",
+    "decision_seconds": 4.0,
+    "max_minutes": 16.0,
+    "credits": 10000,
+    "node": "node",
+    "timeout": 120.0,
+    "starting_units": 0,
+    "opening": "guided",
+    "opening_seconds": 420.0,
+    "gamma": 0.995,
+    "shaping": 0.1
+  },
+  "train_config": {
+    "steps": 16384,
+    "workers": 4,
+    "seed": 2026,
+    "learning_rate": 0.0003,
+    "n_steps": 128,
+    "batch_size": 256,
+    "epochs": 4,
+    "hidden": 128,
+    "ent_coef": 0.015,
+    "checkpoint_every": 2048,
+    "eval_every": 8192,
+    "eval_matches": 3,
+    "eval_opponents": [
+      "rule:balanced",
+      "rule:rush",
+      "rule:economy",
+      "rule:idle"
+    ],
+    "eval_maps": [],
+    "eval_seed": 34001,
+    "opponent": "curriculum",
+    "self_play": true,
+    "bc_episodes": 18,
+    "bc_epochs": 16,
+    "device": "cpu",
+    "torch_threads": 1
+  },
+  "run": "chrono_final",
+  "score": 0.5416666666666666,
+  "eval_file": "eval_selection_8192.json",
+  "note": "Single development test map; guided opening; experimental initial weights, not a strong final agent."
+}

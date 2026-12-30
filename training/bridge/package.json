@@ -1,0 +1,23 @@
+{
+  "name": "redalpha-chrono-bridge",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RED-ALPHA: offline-only Chrono Divide adapter",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/*.test.js"
+  },
+  "dependencies": {
+    "@chronodivide/game-api": "0.80.0",
+    "@datastructures-js/priority-queue": "^6.4.0",
+    "@timohausmann/quadtree-ts": "^2.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "~5.9.3"
+  }
+}

@@ -1,0 +1,11 @@
+Supalosa Chrono Divide bot — Copyright (c) 2022-2026 Supalosa and contributors
+https://github.com/Supalosa/supalosa-chronodivide-bot
+Commit 39b987b91139fdf3f9bad529456cbcab28091227, packages/chronodivide-bot/src
+MIT license for the original code (see LICENSE).
+
+RedAlpha added explicit .js suffixes to relative TypeScript imports for NodeNext.
+No game-api source changes were needed for 0.80.0. Offline lifecycle and snapshot
+integration live outside this directory. No driver or game assets are included.
+For player visibility, rally, defense and attack targeting use possible map
+starts instead of enemy spawn assignments. Sector threats count visible units
+only. Expansion and refinery proximity checks count own structures only.

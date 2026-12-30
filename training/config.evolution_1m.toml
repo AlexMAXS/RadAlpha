@@ -1,0 +1,48 @@
+# 正式进化计划：必须使用你有权使用的完整 RA2 原版游戏资料。
+# 此文件不包含或下载游戏文件。未通过完整真实预检绝不启动训练。
+[game]
+backend = "chrono"
+mix_dir = ""
+# 这些是原版候选地图 ID，不代表已在你的安装上通过验证。
+maps = ["mp06t2.map", "mp11t2.map", "mp08t2.map", "mp14t2.map"]
+faction = "random"
+opponent_faction = "random"
+balanced_cycle = true
+opening = "learn"
+opening_seconds = 420.0
+decision_seconds = 3.0
+max_minutes = 20.0
+credits = 10000
+starting_units = 0
+gamma = 0.999
+shaping = 0.10
+timeout = 180.0
+node = "node"
+
+[evolution]
+# 100万是新增正式 PPO 决策，不包含 v2 种子的步数，也不包含开局/验证局。
+target_new_steps = 1000000
+workers = 4
+n_steps = 250
+batch_size = 250
+checkpoint_every = 10000
+snapshot_every = 20000
+validation_every = 100000
+# 验证集用于冠军选择；holdout 在达到全部预算后才第一次测策略。
+validation_maps = ["mp02t2.map", "mp21s2.map"]
+holdout_maps = ["mp29u2.map", "mp31s2.map"]
+validation_opponents = ["rule:balanced", "rule:rush", "rule:economy", "rule:defense", "rule:tech"]
+validation_repetitions = 3
+head_to_head_repetitions = 1
+holdout_repetitions = 10
+# 晋级至少提高2.5个百分点的固定矩阵得分，且各图不得明显退化。
+promotion_margin = 0.025
+map_tolerance = 0.10
+max_invalid_rate = 0.01
+head_to_head_threshold = 0.50
+seed = 20261206
+validation_seed = 34001
+holdout_seed = 934001
+seed_checkpoint = "runs/chrono_v2/best.zip"
+device = "cpu"
+torch_threads = 1

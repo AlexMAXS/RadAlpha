@@ -1,0 +1,44 @@
+# 赤潮 V2.0：复制为 config.local.toml 后修改
+# 运行：python -m redalpha train-config --config config.local.toml
+[game]
+# toy = 教学仿真；chrono = 真实红警2复刻引擎
+backend = "toy"
+mix_dir = ""
+maps = ["mp06t2.map"]
+faction = "random"
+opponent_faction = "random"
+decision_seconds = 3.0
+max_minutes = 20.0
+credits = 10000
+starting_units = 0
+# learn = 从基地车开始学习
+opening = "learn"
+opening_seconds = 420.0
+gamma = 0.999
+shaping = 0.10
+timeout = 120.0
+node = "node"
+
+[training]
+steps = 1000000
+workers = 4
+seed = 42
+learning_rate = 0.00025
+n_steps = 512
+batch_size = 512
+epochs = 4
+hidden = 512
+ent_coef = 0.012
+opponent = "curriculum"
+self_play = true
+bc_episodes = 80
+bc_epochs = 5
+checkpoint_every = 40960
+eval_every = 253952
+eval_matches = 24
+eval_seed = 34001
+eval_opponents = ["rule:balanced", "rule:rush", "rule:defense"]
+# 实际研究建议填写与训练集合不同的可用地图
+eval_maps = []
+device = "cpu"
+torch_threads = 1

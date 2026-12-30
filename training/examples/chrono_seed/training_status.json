@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "backend": "chrono",
+  "num_timesteps": 16384,
+  "goal": 16384,
+  "session_episodes": 104,
+  "recent_50": {
+    "wins": 3,
+    "losses": 2,
+    "draws": 45
+  },
+  "best_eval_score": 0.5416666666666666,
+  "elapsed_seconds": 221.45650146199978,
+  "run_dir": "examples/chrono_seed",
+  "latest_opponent": "rule:balanced",
+  "league_snapshots": 9,
+  "ppo_updates": 128
+}

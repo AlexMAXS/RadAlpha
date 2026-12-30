@@ -1,0 +1,6 @@
+# Install CPU PyTorch first (see README_CN.md), then this file.
+numpy>=1.26,<3
+gymnasium==1.2.3
+stable-baselines3==2.7.1
+sb3-contrib==2.7.1
+rich>=13.9,<15

@@ -1,0 +1,115 @@
+{
+  "backend": "chrono",
+  "samples": 1726,
+  "epochs": 16,
+  "cross_entropy": [
+    1.592139184474945,
+    1.5054699267659868,
+    1.419614383152553,
+    1.3781493306159973,
+    1.3401830536978585,
+    1.3199954714093889,
+    1.3080073084150041,
+    1.2856318184307642,
+    1.2725146157400948,
+    1.2551529152052743,
+    1.2412082212311881,
+    1.2242929765156336,
+    1.2152913893972124,
+    1.2143449016979762,
+    1.1985349655151367,
+    1.2050989610808236
+  ],
+  "games": [
+    {
+      "style": "rule:balanced",
+      "outcome": "draw",
+      "steps": 168
+    },
+    {
+      "style": "rule:rush",
+      "outcome": "win",
+      "steps": 117
+    },
+    {
+      "style": "rule:economy",
+      "outcome": "win",
+      "steps": 69
+    },
+    {
+      "style": "rule:defense",
+      "outcome": "draw",
+      "steps": 168
+    },
+    {
+      "style": "rule:tech",
+      "outcome": "win",
+      "steps": 64
+    },
+    {
+      "style": "rule:balanced",
+      "outcome": "draw",
+      "steps": 168
+    },
+    {
+      "style": "rule:rush",
+      "outcome": "draw",
+      "steps": 168
+    },
+    {
+      "style": "rule:economy",
+      "outcome": "draw",
+      "steps": 171
+    },
+    {
+      "style": "rule:defense",
+      "outcome": "draw",
+      "steps": 168
+    },
+    {
+      "style": "rule:tech",
+      "outcome": "win",
+      "steps": 81
+    },
+    {
+      "style": "rule:balanced",
+      "outcome": "win",
+      "steps": 76
+    },
+    {
+      "style": "rule:rush",
+      "outcome": "loss",
+      "steps": 135
+    },
+    {
+      "style": "rule:economy",
+      "outcome": "draw",
+      "steps": 168
+    },
+    {
+      "style": "rule:defense",
+      "outcome": "draw",
+      "steps": 168
+    },
+    {
+      "style": "rule:tech",
+      "outcome": "win",
+      "steps": 155
+    },
+    {
+      "style": "rule:balanced",
+      "outcome": "draw",
+      "steps": 168
+    },
+    {
+      "style": "rule:rush",
+      "outcome": "win",
+      "steps": 69
+    },
+    {
+      "style": "rule:economy",
+      "outcome": "win",
+      "steps": 65
+    }
+  ]
+}
